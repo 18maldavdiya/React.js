@@ -3,10 +3,12 @@ const mongoose = require("mongoose");
 
 const noteSchema = new mongoose.Schema({ // this is used for the creating the schema in database
     title : String,   //string s data type
-    dessription : String,
+    description : String,
 })
 
 const noteModel = mongoose.model('node',noteSchema)
+
+
 
 module.exports = noteModel
 
