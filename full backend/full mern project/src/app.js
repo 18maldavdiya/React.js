@@ -3,12 +3,13 @@ const multer = require('multer')
 // multer is a middleware which is used for file and image sharing in req.body
 
 const app = express();
-app.use(express.json);
+app.use(express.json());
 
-const upload = multer({storage : multer.memoryStorage()})
+const upload = multer({storage : multer.memoryStorage()}) // it is the middleware we use for the uplofing files 
 
-app.post('/create-post',async(req,res)=>{
-    console.log(req.body)
+app.post('/create-post',upload.single('image') ,async(req,res)=>{
+    console.log(req.body);
+    console.log(req.file);
 })
 
 
