@@ -3,7 +3,7 @@ const ImageKit = require('@imagekit/nodejs');
 
 const imageKit = new ImageKit({
     // Directly provide your NEW ImageKit private key
-    privateKey: ""
+    privateKey: "IMAGEKIT_PRIVATE_KEY"
 });
 
 // Function to upload image using Buffer
